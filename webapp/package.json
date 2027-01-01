@@ -10,13 +10,13 @@
     "test": "node --test tests/*.test.cjs"
   },
   "devDependencies": {
-    "@babel/core": "8.1.4",
-    "@babel/preset-env": "8.1.4",
+    "@babel/core": "8.1.9",
+    "@babel/preset-env": "8.1.5",
     "@eslint/js": "10.0.1",
     "babel-loader": "10.1.1",
-    "eslint": "10.16.0",
-    "globals": "17.14.0",
-    "webpack": "5.113.0",
+    "eslint": "10.17.0",
+    "globals": "17.15.1",
+    "webpack": "5.114.5",
     "webpack-cli": "7.3.1"
   }
 }
